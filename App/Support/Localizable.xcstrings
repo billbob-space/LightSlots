@@ -1,0 +1,2166 @@
+{
+ "sourceLanguage": "en",
+ "strings": {
+  "": {
+   "shouldTranslate": false
+  },
+  "%@": {
+   "shouldTranslate": false
+  },
+  "%@ cannot be reached at %@.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ est injoignable à %2$@."
+     }
+    }
+   }
+  },
+  "%@ cannot be reached.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%@ est injoignable."
+     }
+    }
+   }
+  },
+  "%@ confirmed every program.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%@ a confirmé tous les modes."
+     }
+    }
+   }
+  },
+  "%@ did not answer after 3 attempts.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%@ n’a pas répondu après 3 essais."
+     }
+    }
+   }
+  },
+  "%@ did not confirm the end of the preview.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%@ n’a pas confirmé la fin de l’aperçu."
+     }
+    }
+   }
+  },
+  "%@ hidden in the curves: the values can still be edited and will be sent.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%@ : masqué dans les courbes, mais ses valeurs restent modifiables et seront envoyées."
+     }
+    }
+   }
+  },
+  "%@ is not accepted": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%@ n’est pas accepté"
+     }
+    }
+   }
+  },
+  "%@ refused the name %@.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%1$@ a refusé le nom %2$@."
+     }
+    }
+   }
+  },
+  "%@ will join this network and leave the current one.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%@ rejoindra ce réseau et quittera le réseau actuel."
+     }
+    }
+   }
+  },
+  "%@ · %@": {
+   "shouldTranslate": false
+  },
+  "%@, %@": {
+   "shouldTranslate": false
+  },
+  "%lld %%": {
+   "shouldTranslate": false
+  },
+  "%lld bytes left of %lld": {
+   "localizations": {
+    "en": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%#@n@ left of %2$lld"
+     },
+     "substitutions": {
+      "n": {
+       "argNum": 1,
+       "formatSpecifier": "lld",
+       "variations": {
+        "plural": {
+         "one": {
+          "stringUnit": {
+           "state": "translated",
+           "value": "%arg byte"
+          }
+         },
+         "other": {
+          "stringUnit": {
+           "state": "translated",
+           "value": "%arg bytes"
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%#@n@ sur %2$lld"
+     },
+     "substitutions": {
+      "n": {
+       "argNum": 1,
+       "formatSpecifier": "lld",
+       "variations": {
+        "plural": {
+         "one": {
+          "stringUnit": {
+           "state": "translated",
+           "value": "%arg octet restant"
+          }
+         },
+         "other": {
+          "stringUnit": {
+           "state": "translated",
+           "value": "%arg octets restants"
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld devices on the network": {
+   "localizations": {
+    "en": {
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%lld device on the network"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%lld devices on the network"
+        }
+       }
+      }
+     }
+    },
+    "fr": {
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%lld appareil sur le réseau"
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "%lld appareils sur le réseau"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "%lld of %lld": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%1$lld sur %2$lld"
+     }
+    }
+   }
+  },
+  "%lld slots · %@ → %@": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%1$lld créneaux · %2$@ → %3$@"
+     }
+    }
+   }
+  },
+  "1 slot · %@": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "1 créneau · %@"
+     }
+    }
+   }
+  },
+  "20 programs at most.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "20 modes au plus."
+     }
+    }
+   }
+  },
+  "30-minute steps · read only": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Paliers de 30 min · lecture seule"
+     }
+    }
+   }
+  },
+  "A channel goes from 0 to 100 %%. Correct the value, or Esc to keep %u.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Un canal va de 0 à 100 %%. Corrigez la valeur, ou Échap pour garder %u."
+     }
+    }
+   }
+  },
+  "A program is a day of light, in 48 half-hour slots.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Un mode est une journée de lumière, en 48 créneaux d’une demi-heure."
+     }
+    }
+   }
+  },
+  "AES": {
+   "shouldTranslate": false
+  },
+  "About LightSlots": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "À propos de LightSlots"
+     }
+    }
+   }
+  },
+  "Add a program": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ajouter un mode"
+     }
+    }
+   }
+  },
+  "Another application uses the port LightSlots needs to talk to controllers. Quit it, then search again.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Une autre application occupe le port dont LightSlots a besoin pour parler aux contrôleurs. Quittez-la, puis relancez la recherche."
+     }
+    }
+   }
+  },
+  "Aquarium": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aquarium"
+     }
+    }
+   }
+  },
+  "Arrows, Tab, Return · ⇧-click to extend": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Flèches, Tab, Entrée · ⇧-clic pour étendre"
+     }
+    }
+   }
+  },
+  "Bedroom": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chambre"
+     }
+    }
+   }
+  },
+  "Box": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Boîtier"
+     }
+    }
+   }
+  },
+  "Cancel": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Annuler"
+     }
+    }
+   }
+  },
+  "Change the device icon": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Changer l’icône de l’appareil"
+     }
+    }
+   }
+  },
+  "Channel %lld": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Canal %lld"
+     }
+    }
+   }
+  },
+  "Check that it is on and on the same network as this Mac, then try again.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vérifiez qu’il est allumé et sur le même réseau que ce Mac, puis réessayez."
+     }
+    }
+   }
+  },
+  "Check that the controller is on and connected to the same network as this Mac, then search again.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vérifiez que le contrôleur est allumé et relié au même réseau que ce Mac, puis relancez la recherche."
+     }
+    }
+   }
+  },
+  "Clock": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Horloge"
+     }
+    }
+   }
+  },
+  "Close": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fermer"
+     }
+    }
+   }
+  },
+  "Cloud": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nuage"
+     }
+    }
+   }
+  },
+  "Community project, not affiliated with any lamp or controller maker.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Projet communautaire, sans lien avec un fabricant de lampes ou de contrôleurs."
+     }
+    }
+   }
+  },
+  "Connect": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Raccorder"
+     }
+    }
+   }
+  },
+  "Connect %@ to Wi-Fi": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Raccorder %@ au Wi-Fi"
+     }
+    }
+   }
+  },
+  "Connect it to the Wi-Fi or wired network of your controller, then search again.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Connectez-le au Wi-Fi ou au réseau filaire de votre contrôleur, puis relancez la recherche."
+     }
+    }
+   }
+  },
+  "Copy": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Copier"
+     }
+    }
+   }
+  },
+  "Curves in 30-minute Steps": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Courbes en paliers de 30 minutes"
+     }
+    }
+   }
+  },
+  "Curves of the program, 5 channels over 24 hours. Selection: %@": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Courbes du mode, 5 canaux sur 24 heures. Sélection : %@"
+     }
+    }
+   }
+  },
+  "Delete": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Supprimer"
+     }
+    }
+   }
+  },
+  "Delete %@?": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Supprimer %@ ?"
+     }
+    }
+   }
+  },
+  "Delete…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Supprimer…"
+     }
+    }
+   }
+  },
+  "Device name": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nom de l’appareil"
+     }
+    }
+   }
+  },
+  "Device time": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Heure de l’appareil"
+     }
+    }
+   }
+  },
+  "Devices": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Appareils"
+     }
+    }
+   }
+  },
+  "Dismiss": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Masquer"
+     }
+    }
+   }
+  },
+  "Done": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Terminé"
+     }
+    }
+   }
+  },
+  "Drop": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Goutte"
+     }
+    }
+   }
+  },
+  "Duplicate": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Dupliquer"
+     }
+    }
+   }
+  },
+  "Encryption": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Chiffrement"
+     }
+    }
+   }
+  },
+  "Entry refused: the previous value is kept.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Saisie refusée : la valeur précédente est conservée."
+     }
+    }
+   }
+  },
+  "Erase": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Effacer"
+     }
+    }
+   }
+  },
+  "Erase the programs of %@?": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Effacer les modes de %@ ?"
+     }
+    }
+   }
+  },
+  "Erase the programs of the device": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Effacer les modes de l’appareil"
+     }
+    }
+   }
+  },
+  "Erased": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Effacé"
+     }
+    }
+   }
+  },
+  "Erase…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Effacer…"
+     }
+    }
+   }
+  },
+  "Erasing…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Effacement en cours…"
+     }
+    }
+   }
+  },
+  "Every program stored on the device will be deleted. The %lld programs of this Mac are kept: you can send them again.": {
+   "localizations": {
+    "en": {
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Every program stored on the device will be deleted. The %lld program of this Mac is kept: you can send it again."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Every program stored on the device will be deleted. The %lld programs of this Mac are kept: you can send them again."
+        }
+       }
+      }
+     }
+    },
+    "fr": {
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Tous les modes enregistrés sur l’appareil seront supprimés. Le mode de ce Mac est conservé (%lld) : vous pourrez le renvoyer."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Tous les modes enregistrés sur l’appareil seront supprimés. Les %lld modes de ce Mac sont conservés : vous pourrez les renvoyer."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Every value is 0 %. Type them in the table, or paste rows copied from a spreadsheet (⌘V).": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Toutes les valeurs sont à 0 %. Saisissez-les dans le tableau, ou collez des lignes copiées depuis un tableur (⌘V)."
+     }
+    }
+   }
+  },
+  "Export…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Exporter…"
+     }
+    }
+   }
+  },
+  "Fills the rows in between evenly, channel by channel, from the first row to the last.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Remplit les lignes intermédiaires de façon régulière, canal par canal, entre la première et la dernière ligne."
+     }
+    }
+   }
+  },
+  "House": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Maison"
+     }
+    }
+   }
+  },
+  "IP address": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Adresse IP"
+     }
+    }
+   }
+  },
+  "Identifier": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Identifiant"
+     }
+    }
+   }
+  },
+  "If the name or password is wrong, %@ will not be able to join the network and cannot be reached from this Mac any more.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Si le nom ou le mot de passe est faux, %@ ne pourra pas rejoindre le réseau et deviendra injoignable depuis ce Mac."
+     }
+    }
+   }
+  },
+  "Import": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Importation"
+     }
+    }
+   }
+  },
+  "Import…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Importer…"
+     }
+    }
+   }
+  },
+  "It accepts up to 9 characters, without accents or emoji. Rename these programs, then send.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Il accepte 9 caractères au plus, sans accents ni emoji. Renommez ces modes, puis envoyez."
+     }
+    }
+   }
+  },
+  "It may be off, or on another address or network. Search again to find it.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Il est peut-être éteint, ou a changé d’adresse ou de réseau. Relancez la recherche pour le retrouver."
+     }
+    }
+   }
+  },
+  "It may still be playing it: start a preview again and stop it, or restart the device.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Il le joue peut-être encore : relancez un aperçu puis arrêtez-le, ou redémarrez l’appareil."
+     }
+    }
+   }
+  },
+  "Join a Wi-Fi network": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Raccorder au Wi-Fi"
+     }
+    }
+   }
+  },
+  "Joining…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Raccordement en cours…"
+     }
+    }
+   }
+  },
+  "Join…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Raccorder…"
+     }
+    }
+   }
+  },
+  "Keep Running": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Continuer"
+     }
+    }
+   }
+  },
+  "Keep the device on until the end.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Laissez l’appareil allumé jusqu’à la fin."
+     }
+    }
+   }
+  },
+  "Lamp": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lampe"
+     }
+    }
+   }
+  },
+  "LightSlots": {
+   "shouldTranslate": false
+  },
+  "LightSlots is asking the local network. This takes one or two seconds.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "LightSlots interroge le réseau local. Cela prend une à deux secondes."
+     }
+    }
+   }
+  },
+  "Living room": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Salon"
+     }
+    }
+   }
+  },
+  "Local network access denied": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Accès au réseau local refusé"
+     }
+    }
+   }
+  },
+  "Makes %@ join another Wi-Fi network.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Fait rejoindre un autre réseau Wi-Fi à %@."
+     }
+    }
+   }
+  },
+  "Moon": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lune"
+     }
+    }
+   }
+  },
+  "Move Down": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Descendre"
+     }
+    }
+   }
+  },
+  "Move Up": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Monter"
+     }
+    }
+   }
+  },
+  "Name and Icon": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nom et icône"
+     }
+    }
+   }
+  },
+  "Name and Icon…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nom et icône…"
+     }
+    }
+   }
+  },
+  "Network": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Réseau"
+     }
+    }
+   }
+  },
+  "Network name": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nom du réseau"
+     }
+    }
+   }
+  },
+  "Network port already in use": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Port réseau déjà utilisé"
+     }
+    }
+   }
+  },
+  "Network type": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Type de réseau"
+     }
+    }
+   }
+  },
+  "New Program": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nouveau mode"
+     }
+    }
+   }
+  },
+  "No device": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aucun appareil"
+     }
+    }
+   }
+  },
+  "No device found": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aucun appareil trouvé"
+     }
+    }
+   }
+  },
+  "No device.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aucun appareil."
+     }
+    }
+   }
+  },
+  "No program yet": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aucun mode"
+     }
+    }
+   }
+  },
+  "Not saved: the file cannot be written": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Non enregistré : le fichier ne peut pas être écrit"
+     }
+    }
+   }
+  },
+  "Nothing pasted: 5 values from 0 to 100 are needed on each line.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rien n’a été collé : chaque ligne doit contenir 5 valeurs de 0 à 100."
+     }
+    }
+   }
+  },
+  "Nothing pasted: there are more rows than slots left in the day.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rien n’a été collé : il y a plus de lignes que de créneaux restants."
+     }
+    }
+   }
+  },
+  "Nothing was sent": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rien n’a été envoyé"
+     }
+    }
+   }
+  },
+  "OK": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "OK"
+     }
+    }
+   }
+  },
+  "Office": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Bureau"
+     }
+    }
+   }
+  },
+  "One operation at a time: the other actions wait for the current one to end.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Une seule opération à la fois : les autres actions attendent la fin de celle en cours."
+     }
+    }
+   }
+  },
+  "Open Network Settings…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ouvrir les réglages Réseau…"
+     }
+    }
+   }
+  },
+  "Open System Settings…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ouvrir les Réglages Système…"
+     }
+    }
+   }
+  },
+  "Open network": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Réseau ouvert"
+     }
+    }
+   }
+  },
+  "Password": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mot de passe"
+     }
+    }
+   }
+  },
+  "Paste": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Coller"
+     }
+    }
+   }
+  },
+  "Plants": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Plantes"
+     }
+    }
+   }
+  },
+  "Preview": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aperçu"
+     }
+    }
+   }
+  },
+  "Preview: %@": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aperçu : %@"
+     }
+    }
+   }
+  },
+  "Program": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mode"
+     }
+    }
+   }
+  },
+  "Program %lld of %lld": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mode %1$lld sur %2$lld"
+     }
+    }
+   }
+  },
+  "Program name": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Nom du mode"
+     }
+    }
+   }
+  },
+  "Programs": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Modes"
+     }
+    }
+   }
+  },
+  "Protected network": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Réseau protégé"
+     }
+    }
+   }
+  },
+  "Quit": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Quitter"
+     }
+    }
+   }
+  },
+  "Quit the other application that uses it, then try again.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Quittez l’autre application qui l’utilise, puis réessayez."
+     }
+    }
+   }
+  },
+  "Quit while an operation is running?": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Quitter pendant une opération ?"
+     }
+    }
+   }
+  },
+  "Ramp": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rampe"
+     }
+    }
+   }
+  },
+  "Ramp %@ → %@": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rampe %1$@ → %2$@"
+     }
+    }
+   }
+  },
+  "Redo": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rétablir"
+     }
+    }
+   }
+  },
+  "Remember the password on this Mac": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Mémoriser le mot de passe sur ce Mac"
+     }
+    }
+   }
+  },
+  "Save": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enregistrer"
+     }
+    }
+   }
+  },
+  "Saved": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enregistré"
+     }
+    }
+   }
+  },
+  "Saved automatically · ⌘Z to undo": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Enregistrement automatique · ⌘Z pour annuler"
+     }
+    }
+   }
+  },
+  "Search": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rechercher"
+     }
+    }
+   }
+  },
+  "Searching": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Recherche en cours"
+     }
+    }
+   }
+  },
+  "Searching for controllers…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Recherche des contrôleurs…"
+     }
+    }
+   }
+  },
+  "Searching the local network…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Recherche sur le réseau local…"
+     }
+    }
+   }
+  },
+  "Security": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sécurité"
+     }
+    }
+   }
+  },
+  "Select at least 2 rows (⇧-click) to make a ramp.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sélectionnez au moins 2 lignes (⇧-clic) pour créer une rampe."
+     }
+    }
+   }
+  },
+  "Selection": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sélection"
+     }
+    }
+   }
+  },
+  "Send": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Envoyer"
+     }
+    }
+   }
+  },
+  "Send Again": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Renvoyer"
+     }
+    }
+   }
+  },
+  "Send the programs": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Envoyer les modes"
+     }
+    }
+   }
+  },
+  "Send the programs to %@?": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Envoyer les modes à %@ ?"
+     }
+    }
+   }
+  },
+  "Sending stopped %@.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "L’envoi s’est arrêté %@."
+     }
+    }
+   }
+  },
+  "Sending to %@": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Envoi à %@"
+     }
+    }
+   }
+  },
+  "Sends the %lld programs of this Mac to the device.": {
+   "localizations": {
+    "en": {
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Sends the %lld program of this Mac to the device."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Sends the %lld programs of this Mac to the device."
+        }
+       }
+      }
+     }
+    },
+    "fr": {
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Envoie à l’appareil le mode de ce Mac (%lld)."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Envoie à l’appareil les %lld modes de ce Mac."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "Sends the time of this Mac to %@.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Envoie l’heure de ce Mac à %@."
+     }
+    }
+   }
+  },
+  "Send…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Envoyer…"
+     }
+    }
+   }
+  },
+  "Sent": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Envoyé"
+     }
+    }
+   }
+  },
+  "Set Time": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Régler l’heure"
+     }
+    }
+   }
+  },
+  "Settings received": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Réglages reçus"
+     }
+    }
+   }
+  },
+  "Setting…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Réglage en cours…"
+     }
+    }
+   }
+  },
+  "Smooth · read only": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Lissées · lecture seule"
+     }
+    }
+   }
+  },
+  "Spark": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Étincelle"
+     }
+    }
+   }
+  },
+  "Star": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Étoile"
+     }
+    }
+   }
+  },
+  "Start": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Début"
+     }
+    }
+   }
+  },
+  "Stop": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Stop"
+     }
+    }
+   }
+  },
+  "Stopping…": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Arrêt en cours…"
+     }
+    }
+   }
+  },
+  "Sun": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Soleil"
+     }
+    }
+   }
+  },
+  "Sunrise": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Aube"
+     }
+    }
+   }
+  },
+  "Sunset": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Crépuscule"
+     }
+    }
+   }
+  },
+  "TKIP": {
+   "shouldTranslate": false
+  },
+  "Table of slots, 48 rows, 5 channels": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tableau des créneaux, 48 lignes, 5 canaux"
+     }
+    }
+   }
+  },
+  "Target device": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Appareil visé"
+     }
+    }
+   }
+  },
+  "The %lld programs of this Mac will be sent. Those already on the device may be replaced.": {
+   "localizations": {
+    "en": {
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "The %lld program of this Mac will be sent. Those already on the device may be replaced."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "The %lld programs of this Mac will be sent. Those already on the device may be replaced."
+        }
+       }
+      }
+     }
+    },
+    "fr": {
+     "variations": {
+      "plural": {
+       "one": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Le mode de ce Mac sera envoyé (%lld). Ceux déjà présents sur l’appareil peuvent être remplacés."
+        }
+       },
+       "other": {
+        "stringUnit": {
+         "state": "translated",
+         "value": "Les %lld modes de ce Mac seront envoyés. Ceux déjà présents sur l’appareil peuvent être remplacés."
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "The device accepts up to 9 characters, without accents or emoji. Rename the program, then send again.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "L’appareil accepte 9 caractères au plus, sans accents ni emoji. Renommez le mode, puis renvoyez."
+     }
+    }
+   }
+  },
+  "The device may be left with an incomplete operation.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "L’appareil peut rester sur une opération inachevée."
+     }
+    }
+   }
+  },
+  "The device may hold only part of the programs. Send everything again from the start.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "L’appareil n’a peut-être qu’une partie des modes. Renvoyez tout depuis le début."
+     }
+    }
+   }
+  },
+  "The device would refuse: %@.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "L’appareil refuserait : %@."
+     }
+    }
+   }
+  },
+  "The file was set aside and LightSlots starts empty. It is kept here: %@": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Le fichier a été mis de côté et LightSlots démarre à vide. Il est conservé ici : %@"
+     }
+    }
+   }
+  },
+  "The list is rebuilt at each launch; names and icons are remembered.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "La liste est refaite à chaque lancement ; noms et icônes sont mémorisés."
+     }
+    }
+   }
+  },
+  "The name and icon are stored on this Mac only; the device knows nothing about them.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Le nom et l’icône sont enregistrés sur ce Mac uniquement ; l’appareil n’en sait rien."
+     }
+    }
+   }
+  },
+  "The name of program %lld cannot be sent.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Le nom du mode %lld ne peut pas être envoyé."
+     }
+    }
+   }
+  },
+  "The network port is already in use.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Le port réseau est déjà utilisé."
+     }
+    }
+   }
+  },
+  "The operation failed.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "L’opération a échoué."
+     }
+    }
+   }
+  },
+  "The programs of this Mac are kept.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Les modes de ce Mac sont conservés."
+     }
+    }
+   }
+  },
+  "The programs were not all sent": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tous les modes n’ont pas été envoyés"
+     }
+    }
+   }
+  },
+  "The search could not be made": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "La recherche n’a pas pu se faire"
+     }
+    }
+   }
+  },
+  "The search could not be made.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "La recherche n’a pas pu se faire."
+     }
+    }
+   }
+  },
+  "The upload is incomplete. Use at most 9 characters, without accents or emoji, then send again from the start.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "L’envoi est incomplet. Utilisez 9 caractères au plus, sans accents ni emoji, puis renvoyez depuis le début."
+     }
+    }
+   }
+  },
+  "This Mac is not connected to any network": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ce Mac n’est relié à aucun réseau"
+     }
+    }
+   }
+  },
+  "This cannot be undone. The device is not changed.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Cette action est définitive. L’appareil n’est pas modifié."
+     }
+    }
+   }
+  },
+  "This file comes from a newer version of LightSlots. Nothing was imported.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ce fichier vient d’une version plus récente de LightSlots. Rien n’a été importé."
+     }
+    }
+   }
+  },
+  "This file holds too many programs: %lld can still be added. Nothing was imported.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ce fichier contient trop de modes : il reste %lld place(s). Rien n’a été importé."
+     }
+    }
+   }
+  },
+  "This is not a valid LightSlots file. Nothing was imported.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ce fichier LightSlots n’est pas valide. Rien n’a été importé."
+     }
+    }
+   }
+  },
+  "This program is empty": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Ce mode est vide"
+     }
+    }
+   }
+  },
+  "Time set: %@": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Heure réglée : %@"
+     }
+    }
+   }
+  },
+  "Too long, bytes left: %lld; not accepted.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Trop long, il reste %lld octet(s) : refusé."
+     }
+    }
+   }
+  },
+  "Try Again": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Réessayer"
+     }
+    }
+   }
+  },
+  "Undo": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Annuler"
+     }
+    }
+   }
+  },
+  "WPA": {
+   "shouldTranslate": false
+  },
+  "WPA2": {
+   "shouldTranslate": false
+  },
+  "Without this permission, LightSlots cannot find your controllers. Allow it in System Settings › Privacy & Security › Local Network, then search again.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Sans cette autorisation, LightSlots ne peut pas trouver vos contrôleurs. Autorisez-la dans Réglages Système › Confidentialité et sécurité › Réseau local, puis relancez la recherche."
+     }
+    }
+   }
+  },
+  "Your programs could not be read": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Vos modes n’ont pas pu être lus"
+     }
+    }
+   }
+  },
+  "at %@ (slot %lld of 48) in program %lld": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "à %1$@ (créneau %2$lld sur 48), mode %3$lld"
+     }
+    }
+   }
+  },
+  "at the end of program %lld": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "à la fin du mode %lld"
+     }
+    }
+   }
+  },
+  "at the final frame": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "à la trame finale"
+     }
+    }
+   }
+  },
+  "at the start of program %lld": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "au début du mode %lld"
+     }
+    }
+   }
+  },
+  "hidden": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "masqué"
+     }
+    }
+   }
+  },
+  "max": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "max"
+     }
+    }
+   }
+  },
+  "shown": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "affiché"
+     }
+    }
+   }
+  },
+  "slot %lld of 48": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "créneau %lld sur 48"
+     }
+    }
+   }
+  },
+  "spaces count": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "les espaces comptent"
+     }
+    }
+   }
+  },
+  "the device shows the first 7": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "l’appareil n’affiche que les 7 premiers"
+     }
+    }
+   }
+  },
+  "“%@” is not accepted: letters without accents, digits and punctuation only.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "« %@ » refusé : lettres sans accent, chiffres et ponctuation seulement."
+     }
+    }
+   }
+  },
+  "“%@” takes %lld bytes, %lld left: not accepted.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "« %1$@ » compte %2$lld octet(s), il en reste %3$lld : refusé."
+     }
+    }
+   }
+  }
+ },
+ "version": "1.0"
+}

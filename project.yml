@@ -1,0 +1,69 @@
+name: LightSlots
+options:
+  bundleIdPrefix: org.lightslots
+  deploymentTarget: { macOS: "15.0" }
+  developmentLanguage: en
+  createIntermediateGroups: true
+packages:
+  TC421Kit: { path: . }
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    DEVELOPMENT_TEAM: ""
+    ENABLE_HARDENED_RUNTIME: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+targets:
+  LightSlots:
+    type: application
+    platform: macOS
+    sources: [App]
+    dependencies:
+      - { package: TC421Kit, product: LightSlotsCore }
+      - { package: TC421Kit, product: TC421Kit }
+    info:
+      path: App/Support/Info.plist
+      properties:
+        CFBundleDisplayName: LightSlots
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.utilities
+        NSHumanReadableCopyright: MIT License. Not affiliated with any lamp or controller maker.
+        NSLocalNetworkUsageDescription: LightSlots looks for your light controllers on the local network and sends them your programs.
+        CFBundleLocalizations: [en, fr]
+        UTExportedTypeDeclarations:
+          - UTTypeIdentifier: org.lightslots.program
+            UTTypeDescription: LightSlots program
+            UTTypeConformsTo: [public.json]
+            UTTypeTagSpecification: { public.filename-extension: [lightslots] }
+    entitlements:
+      path: App/Support/LightSlots.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.network.client: true
+        com.apple.security.network.server: true
+        com.apple.security.files.user-selected.read-write: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.lightslots.app
+  Gallery:
+    type: application
+    platform: macOS
+    sources:
+      - { path: App, excludes: [LightSlotsApp.swift, Support] }
+      - App/Support/Localizable.xcstrings
+      - Gallery
+    dependencies:
+      - { package: TC421Kit, product: LightSlotsCore }
+      - { package: TC421Kit, product: TC421Kit }
+      - { package: TC421Kit, product: TC421Simulator }
+    info:
+      path: Gallery/Info.plist
+      properties: { CFBundleLocalizations: [en, fr] }
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.lightslots.gallery
