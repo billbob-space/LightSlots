@@ -57,6 +57,16 @@
     }
    }
   },
+  "%@ follows the sliders, then goes back to its program when you stop.": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "%@ suit les curseurs, puis reprend son mode quand vous arrêtez."
+     }
+    }
+   }
+  },
   "%@ hidden in the curves: the values can still be edited and will be sent.": {
    "localizations": {
     "fr": {
@@ -295,6 +305,26 @@
      "stringUnit": {
       "state": "translated",
       "value": "Ajouter un mode"
+     }
+    }
+   }
+  },
+  "All Off": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tout éteindre"
+     }
+    }
+   }
+  },
+  "All at Maximum": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Tout au maximum"
      }
     }
    }
@@ -749,6 +779,16 @@
     }
    }
   },
+  "Hand Back": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Rendre la main"
+     }
+    }
+   }
+  },
   "House": {
    "localizations": {
     "fr": {
@@ -908,6 +948,16 @@
      "stringUnit": {
       "state": "translated",
       "value": "LightSlots interroge le réseau local. Cela prend une à deux secondes."
+     }
+    }
+   }
+  },
+  "Live control": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Contrôle manuel"
      }
     }
    }
@@ -1592,6 +1642,16 @@
     }
    }
   },
+  "Set the lamps by hand": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Régler les lampes à la main"
+     }
+    }
+   }
+  },
   "Settings received": {
    "localizations": {
     "fr": {
@@ -1711,6 +1771,16 @@
      "stringUnit": {
       "state": "translated",
       "value": "Tableau des créneaux, 48 lignes, 5 canaux"
+     }
+    }
+   }
+  },
+  "Take Control": {
+   "localizations": {
+    "fr": {
+     "stringUnit": {
+      "state": "translated",
+      "value": "Prendre la main"
      }
     }
    }

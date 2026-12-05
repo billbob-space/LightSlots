@@ -31,6 +31,7 @@ final class MemorySecrets: SecretStore, @unchecked Sendable {
         timing.discoveryWindow = .milliseconds(80)
         timing.previewHold = .milliseconds(5)
         timing.previewStep = .milliseconds(5)
+        timing.liveStep = .milliseconds(1)
         return AppModel(
             store: LibraryStore(file: file), secrets: secrets, timing: timing,
             hasNetwork: { hasNetwork }, makeTransport: makeTransport ?? { transport })
@@ -160,6 +161,29 @@ final class MemorySecrets: SecretStore, @unchecked Sendable {
         #expect(secrets.value == "correct horse")
         await working.join(configuration, remembersPassword: false)
         #expect(secrets.value == nil)
+    }
+
+    @Test func liveControlSendsTheLevelsAndHandsBack() async throws {
+        let simulator = simulator()
+        let model = model(simulator)
+        await model.search()
+        model.setLive(channel: 2, to: 40)
+        let live = Task { await model.startLive() }
+        while await !simulator.received.contains(where: { $0[2] == 0x06 && $0[3] == 0x02 }) {
+            try await Task.sleep(for: .milliseconds(1))
+        }
+        model.setLive(channel: 0, to: 75)
+        try await Task.sleep(for: .milliseconds(150))
+        model.stopLive()
+        await live.value
+        #expect(model.running == nil)
+        #expect(model.liveLevels == [75, 0, 40, 0, 0])
+        let received = await simulator.received
+        let levels = received.filter { $0[2] == 0x06 && $0[3] == 0x02 }.map { Array($0[6..<11]) }
+        #expect(levels.first == [0, 0, 40, 0, 0])
+        #expect(levels.last == [75, 0, 40, 0, 0])
+        #expect(received.last?[2] == 0x03)
+        #expect(model.results[.live] == nil)
     }
 
     @Test func previewFollowsTheSlotsAndStops() async throws {

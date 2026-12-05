@@ -17,6 +17,8 @@ public actor SimulatedController: Transport {
         public var beginPause: Duration = .zero
         /// Answers `87` to every program start, whatever its name.
         public var refuseNames = false
+        /// Ignores a program start received sooner than this after an end of session, as observed on hardware.
+        public var endAllLockout: Duration = .zero
 
         public init() {}
     }
@@ -27,6 +29,7 @@ public actor SimulatedController: Transport {
     private let identity: DeviceID
     private var behavior: Behavior
     private var lastBegin: ContinuousClock.Instant?
+    private var lastEndAll: ContinuousClock.Instant?
 
     public init(identity: DeviceID, behavior: Behavior = Behavior()) {
         self.identity = identity
@@ -65,7 +68,11 @@ public actor SimulatedController: Transport {
         received.append(bytes)
         guard order < behavior.silentFrom, !behavior.silentFrames.contains(order) else { return }
         let now = ContinuousClock.now
-        if bytes[2] == 0x01, bytes[3] == 0x01 { lastBegin = now }
+        if bytes[2] == 0x01, bytes[3] == 0x01 {
+            if let lastEndAll, now - lastEndAll < behavior.endAllLockout { return }
+            lastBegin = now
+        }
+        if bytes[2] == 0x04 { lastEndAll = now }
         if bytes[2] == 0x01, bytes[3] == 0x02, let lastBegin, now - lastBegin < behavior.beginPause { return }
         guard let reply = reply(to: bytes) else { return }
         let copies = behavior.duplicateAcks ? 2 : 1

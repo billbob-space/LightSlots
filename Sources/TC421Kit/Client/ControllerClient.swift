@@ -15,6 +15,7 @@ public actor ControllerClient {
     private var pending: Pending?
     private var found: [Controller] = []
     private var isBusy = false
+    private var sessionEnds: [DeviceID: ContinuousClock.Instant] = [:]
 
     public init(transport: any Transport, port: UInt16 = 5000, timing: Timing = .standard) {
         self.transport = transport
@@ -51,6 +52,17 @@ public actor ControllerClient {
     }
 
     // MARK: Plumbing
+
+    func markSessionEnd(on controller: Controller) {
+        sessionEnds[controller.id] = .now
+    }
+
+    /// Sleeps out the rest of `Timing.endAllCooldown` since this controller's last session.
+    func waitAfterLastSession(on controller: Controller) async throws {
+        guard let end = sessionEnds[controller.id] else { return }
+        let remaining = timing.endAllCooldown - (ContinuousClock.now - end)
+        if remaining > .zero { try await Task.sleep(for: remaining) }
+    }
 
     func exclusively<T: Sendable>(_ body: () async throws -> T) async throws -> T {
         guard !isBusy else { throw ClientError.busy }

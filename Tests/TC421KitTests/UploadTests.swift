@@ -18,6 +18,18 @@ import TC421Simulator
         #expect(begins.map { $0[6] } == [0, 1])
     }
 
+    @Test func waitsAfterTheEndOfASessionBeforeTheNextOne() async throws {
+        var behavior = SimulatedController.Behavior()
+        behavior.endAllLockout = .milliseconds(400)
+        var timing = Timing.fast
+        timing.endAllCooldown = .milliseconds(450)
+        let bench = Bench(behavior, timing: timing)
+        try await bench.client.upload([Self.program("A")], to: bench.controller)
+        try await bench.client.upload([Self.program("B")], to: bench.controller)
+        let begins = await bench.simulator.received.filter { $0[2] == 0x01 && $0[3] == 0x01 }
+        #expect(begins.count == 2)
+    }
+
     @Test(arguments: [
         (0, Step.beginProgram(0)), (1, .slot(program: 0, index: 0)), (20, .slot(program: 0, index: 19)),
         (49, .endProgram(0)), (50, .endAll),

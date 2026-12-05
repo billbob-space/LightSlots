@@ -54,6 +54,7 @@
 - **Edit** up to 20 programs: 48 half-hour slots × 5 channels, 0–100 %, as a table with curves,
   ramps, copy and paste from a spreadsheet, undo.
 - **Send** the programs, **set** the controller's clock, **preview** a program on the lamps in a few seconds.
+- **Drive** the lamps live with one slider per channel, then hand back to the stored program.
 - **Clear** the controller's programs, **join** it to a Wi-Fi network.
 - **Import and export** programs as `.lightslots` files (JSON).
 - Light and dark appearance, English and French.
@@ -80,7 +81,7 @@ cannot be chosen over the network: it is selected on the controller's own keypad
 
 ### Download
 
-1. Download `LightSlots-0.1.0.dmg` from the [latest release](https://github.com/billbob-space/LightSlots/releases/latest).
+1. Download `LightSlots-0.2.0.dmg` from the [latest release](https://github.com/billbob-space/LightSlots/releases/latest).
 2. Open it and drag **LightSlots** to **Applications**.
 3. On first launch, right-click the app and choose **Open**.
 
@@ -148,6 +149,10 @@ swift run tc421 time --mac AABBCCDDEEFF
   is lost.
 - Send a single "end of session" frame after the last program: one after every program can
   lock the controller until its power is cycled.
+- After that frame, wait about 5 seconds before the next upload: a program start sent sooner
+  is ignored, and insisting locks the controller. LightSlots waits 6 seconds.
+- Live control reuses the preview frames: the levels are resent every second, and the
+  "end of program" frame hands back to the stored program.
 - A frame whose command byte is `55` also locks it until a power cycle.
 - Unknown commands `07`–`FF` are ignored; unknown sub-commands of `02`, `03` and `04` are
   answered `89`, `8E` and `94`.

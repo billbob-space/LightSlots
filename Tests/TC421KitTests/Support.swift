@@ -11,6 +11,8 @@ extension Timing {
         timing.discoveryWindow = .milliseconds(120)
         timing.previewHold = .milliseconds(1)
         timing.previewStep = .milliseconds(1)
+        timing.endAllCooldown = .zero
+        timing.liveStep = .milliseconds(1)
         return timing
     }()
 }

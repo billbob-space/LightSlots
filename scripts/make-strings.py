@@ -3,6 +3,9 @@
 import json, os
 
 FR = {
+"Live control": "Contrôle manuel", "Set the lamps by hand": "Régler les lampes à la main",
+"%@ follows the sliders, then goes back to its program when you stop.": "%@ suit les curseurs, puis reprend son mode quand vous arrêtez.",
+"Take Control": "Prendre la main", "Hand Back": "Rendre la main", "All Off": "Tout éteindre", "All at Maximum": "Tout au maximum",
 "%@ cannot be reached at %@.": "%1$@ est injoignable à %2$@.", "%@ cannot be reached.": "%@ est injoignable.",
 "%@ confirmed every program.": "%@ a confirmé tous les modes.",
 "%@ did not answer after 3 attempts.": "%@ n’a pas répondu après 3 essais.",

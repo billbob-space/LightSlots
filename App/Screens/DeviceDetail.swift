@@ -23,6 +23,7 @@ struct DeviceDetail: View {
                 Text("The name and icon are stored on this Mac only; the device knows nothing about them.")
                     .font(.system(size: 11)).foregroundStyle(Theme.secondary).padding(.top, -8)
                 group("Clock") { clock }
+                group("Live control") { live }
                 group("Programs") {
                     upload
                     Theme.border.frame(height: 1)
@@ -39,7 +40,10 @@ struct DeviceDetail: View {
             .frame(maxWidth: .infinity)
         }
         .onAppear { name = profile.name }
-        .onDisappear { if name != profile.name { model.rename(device.id, to: name) } }
+        .onDisappear {
+            if name != profile.name { model.rename(device.id, to: name) }
+            model.stopLive()
+        }
         .task(id: model.results[.clock]) {
             guard case .success = model.results[.clock] else { return }
             try? await Task.sleep(for: .seconds(6))
@@ -178,6 +182,43 @@ struct DeviceDetail: View {
 
     private func isFailed(_ operation: LightSlotsCore.Operation) -> Bool {
         if case .failure = model.results[operation] { true } else { false }
+    }
+
+    private var live: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            row("slider.horizontal.3", "Set the lamps by hand", "\(profile.name) follows the sliders, then goes back to its program when you stop.", .live) {
+                if model.running == .live {
+                    Button("Hand Back") { model.stopLive() }.buttonStyle(PlainButton(kind: .prominent))
+                } else {
+                    Button("Take Control") { Task { await model.startLive() } }.buttonStyle(PlainButton()).disabled(isLocked)
+                }
+            }
+            VStack(alignment: .leading, spacing: 8) {
+                ForEach(Channel.all, id: \.self) { index in
+                    HStack(spacing: 10) {
+                        ChannelKey(index: index, color: Channel.color(index), background: Theme.card, showsLine: false)
+                        ChannelLabel(index: index).frame(width: 74, alignment: .leading)
+                        Slider(
+                            value: Binding(
+                                get: { Double(model.liveLevels[index]) },
+                                set: { model.setLive(channel: index, to: Int($0.rounded())) }),
+                            in: 0...100
+                        )
+                        .tint(Channel.color(index))
+                        .accessibilityLabel(Text(Channel.name(index)))
+                        Text(verbatim: "\(model.liveLevels[index]) %").monospacedDigit()
+                            .frame(width: 46, alignment: .trailing)
+                    }
+                }
+                HStack(spacing: 8) {
+                    Button("All Off") { model.setLiveAll(to: 0) }.buttonStyle(PlainButton())
+                    Button("All at Maximum") { model.setLiveAll(to: 100) }.buttonStyle(PlainButton())
+                }
+                .padding(.top, 2)
+            }
+            .font(.system(size: 12))
+            .padding(.leading, 44).padding(.trailing, 14).padding(.bottom, 14)
+        }
     }
 
     private var upload: some View {

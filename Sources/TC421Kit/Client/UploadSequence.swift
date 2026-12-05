@@ -38,7 +38,10 @@ extension ControllerClient {
     ) async throws {
         try UploadSequence.validate(programs)
         try await exclusively {
+            try await waitAfterLastSession(on: controller)
             for (step, command) in UploadSequence.steps(for: programs) {
+                if case .endAll = step { markSessionEnd(on: controller) }
+                defer { if case .endAll = step { markSessionEnd(on: controller) } }
                 try await request(command, on: controller, step: step)
                 if case .beginProgram = step { try await Task.sleep(for: timing.programPause) }
                 guard case .slot(let program, let index) = step else { continue }

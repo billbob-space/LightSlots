@@ -22,7 +22,7 @@ public enum SearchState: Equatable, Sendable {
 }
 
 public enum Operation: Hashable, Sendable {
-    case clock, clear, wifi, upload, preview
+    case clock, clear, wifi, upload, preview, live
 }
 
 public enum OperationFailure: Equatable, Sendable {
@@ -65,6 +65,8 @@ public final class AppModel {
     public private(set) var uploadProgress: UploadProgress?
     public private(set) var previewSlot: Int?
     public private(set) var isStoppingPreview = false
+    /// Levels of live control, kept between two sessions.
+    public private(set) var liveLevels = Array(repeating: 0, count: Limits.channelCount)
 
     public private(set) var selectedProgramID: UUID?
     public private(set) var editor: SlotEditor?
@@ -86,6 +88,7 @@ public final class AppModel {
     @ObservationIgnored private let makeTransport: @Sendable () throws -> any Transport
     @ObservationIgnored private var client: ControllerClient?
     @ObservationIgnored private var previewTask: Task<Void, any Error>?
+    @ObservationIgnored private var liveInput: AsyncStream<Slot>.Continuation?
     @ObservationIgnored private var savedLibrary = true
 
     public init(
@@ -245,6 +248,35 @@ public final class AppModel {
         isStoppingPreview = true
         previewTask.cancel()
     }
+
+    /// Drives the lamps by hand until `stopLive()`, then the device goes back to its program.
+    public func startLive() async {
+        let (levels, input) = AsyncStream.makeStream(of: Slot.self, bufferingPolicy: .bufferingNewest(1))
+        await run(.live) { client, device in
+            self.liveInput = input
+            input.yield(self.liveSlot)
+            try await client.hold(levels, on: device)
+        }
+        liveInput = nil
+        if case .success = results[.live] { results[.live] = nil }
+    }
+
+    public func setLive(channel: Int, to level: Int) {
+        guard liveLevels.indices.contains(channel) else { return }
+        liveLevels[channel] = min(max(level, 0), 100)
+        liveInput?.yield(liveSlot)
+    }
+
+    public func setLiveAll(to level: Int) {
+        liveLevels = Array(repeating: min(max(level, 0), 100), count: Limits.channelCount)
+        liveInput?.yield(liveSlot)
+    }
+
+    public func stopLive() {
+        liveInput?.finish()
+    }
+
+    private var liveSlot: Slot { try! Slot(liveLevels) }
 
     public func dismissResult(of operation: Operation) { results[operation] = nil }
 
