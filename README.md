@@ -6,6 +6,18 @@ A native macOS app to program 5-channel Wi-Fi LED time controllers sold as **TC4
 Community project. Not affiliated with, endorsed by or linked to any maker or seller of
 these controllers or of their original apps.
 
+![Program editor](screenshots/editor-several.png)
+
+![Devices](screenshots/devices-several.png)
+
+## Download
+
+Get `LightSlots-0.1.0.dmg` from the [latest release](https://github.com/billbob-space/LightSlots/releases/latest),
+open it and drag LightSlots to Applications.
+
+The app is not notarized. On first launch, right-click it and choose **Open**, or allow it in
+System Settings → Privacy & Security.
+
 ## What it does
 
 - Finds controllers on the local network.
