@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>LightSlots</title>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#101522" filter="url(#shadow)"/>
+  <g transform="translate(100 100) scale(8.24)">
+    <path d="M14 66H32L44 28H62L74 66H86" fill="none" stroke="#5B8DEF" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="14" y="78" width="72" height="6" rx="3" fill="#262B38"/>
+    <rect x="38" y="78" width="30" height="6" rx="3" fill="#5B8DEF"/>
+  </g>
+</svg>

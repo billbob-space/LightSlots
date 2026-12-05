@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="assets/logo.svg" alt="LightSlots logo" width="128" height="128" />
+
 <h1>LightSlots</h1>
 
 <p>
